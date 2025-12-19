@@ -1,0 +1,10 @@
+What was changed
+Added a short “Contributing” section in `README.md` linking to the existing `CONTRIBUTING.md` document.
+
+ Why it was changed
+Making contributing guidelines discoverable from the README helps new contributors find the process for reporting issues and submitting pull requests.
+
+ How to test
+1. Open `README.md`.
+2. Scroll to the bottom or to a relevant section.
+3. Confirm that a “Contributing” section with a link to `CONTRIBUTING.md` is present.
