@@ -1,0 +1,9 @@
+ What was changed
+Corrected a few minor typos and rewrote a couple of sentences in `README.md` to improve clarity and readability.
+
+ Why it was changed
+Clearer documentation reduces confusion and improves onboarding for new developers and users.
+
+ How to test
+1. Open `README.md`.
+2. Review the updated lines and verify correct spelling and clarity.
